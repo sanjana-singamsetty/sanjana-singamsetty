@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="262" viewBox="0 0 900 262">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0c29"/><stop offset=".55" stop-color="#1b1145"/><stop offset="1" stop-color="#0b1a33"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a00f4"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#d4a017"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#9aa3ad"/></linearGradient>
+<linearGradient id="bronze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b27a"/><stop offset="1" stop-color="#a0522d"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4a6ff"/><stop offset="1" stop-color="#6a00f4"/></linearGradient>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;} .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;}
+.fade{opacity:0;animation:fi .6s ease forwards;}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pulse{animation:pu 2.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box;}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.35}}
+.draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.2s ease forwards;}
+@keyframes dr{to{stroke-dashoffset:0}}
+
+</style>
+<rect x="1" y="1" width="898" height="260" rx="18" fill="url(#bg)" stroke="#2e2a5c"/>
+<text x="450" y="38" font-size="13" fill="#8b86b8" letter-spacing="3" font-weight="700" text-anchor="middle">HONOURS &amp; AWARDS</text>
+<g class="fade" style="animation-delay:0.0s"><path d="M78 56 L92 96 L108 96 L122 56 Z" fill="url(#acc)" opacity=".75"/><circle cx="100" cy="128" r="42" fill="url(#gold)"/><circle cx="100" cy="128" r="34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 4"/><text x="100" y="141" font-size="34" text-anchor="middle">🥇</text><text x="100" y="198" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">Gold Medalist</text><text x="100" y="218" font-size="13" font-weight="600" fill="#c4b5fd" text-anchor="middle">AI &amp; ML</text><text x="100" y="236" font-size="11" fill="#8b86b8" text-anchor="middle">SRM AP University</text></g>
+<g class="fade" style="animation-delay:0.2s"><path d="M253 56 L267 96 L283 96 L297 56 Z" fill="url(#acc)" opacity=".75"/><circle cx="275" cy="128" r="42" fill="url(#silver)"/><circle cx="275" cy="128" r="34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 4"/><text x="275" y="141" font-size="34" text-anchor="middle">🎓</text><text x="275" y="198" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">3rd Rank</text><text x="275" y="218" font-size="13" font-weight="600" fill="#c4b5fd" text-anchor="middle">CGPA 9.48/10</text><text x="275" y="236" font-size="11" fill="#8b86b8" text-anchor="middle">SRM AP University</text></g>
+<g class="fade" style="animation-delay:0.4s"><path d="M428 56 L442 96 L458 96 L472 56 Z" fill="url(#acc)" opacity=".75"/><circle cx="450" cy="128" r="42" fill="url(#gold)"/><circle cx="450" cy="128" r="34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 4"/><text x="450" y="141" font-size="34" text-anchor="middle">🔬</text><text x="450" y="198" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">Research Day</text><text x="450" y="218" font-size="13" font-weight="600" fill="#c4b5fd" text-anchor="middle">Gold Medal</text><text x="450" y="236" font-size="11" fill="#8b86b8" text-anchor="middle">XAI for CKD</text></g>
+<g class="fade" style="animation-delay:0.6s"><path d="M603 56 L617 96 L633 96 L647 56 Z" fill="url(#acc)" opacity=".75"/><circle cx="625" cy="128" r="42" fill="url(#violet)"/><circle cx="625" cy="128" r="34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 4"/><text x="625" y="141" font-size="34" text-anchor="middle">🏆</text><text x="625" y="198" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">First Prize</text><text x="625" y="218" font-size="13" font-weight="600" fill="#c4b5fd" text-anchor="middle">Research Symposium</text><text x="625" y="236" font-size="11" fill="#8b86b8" text-anchor="middle">Mahindra University</text></g>
+<g class="fade" style="animation-delay:0.8s"><path d="M778 56 L792 96 L808 96 L822 56 Z" fill="url(#acc)" opacity=".75"/><circle cx="800" cy="128" r="42" fill="url(#bronze)"/><circle cx="800" cy="128" r="34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 4"/><text x="800" y="141" font-size="34" text-anchor="middle">🥉</text><text x="800" y="198" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">3rd Place</text><text x="800" y="218" font-size="13" font-weight="600" fill="#c4b5fd" text-anchor="middle">CodeSprint</text><text x="800" y="236" font-size="11" fill="#8b86b8" text-anchor="middle">Coding contest</text></g>
+</svg>

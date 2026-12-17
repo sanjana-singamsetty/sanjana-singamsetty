@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0c29"/><stop offset=".55" stop-color="#1b1145"/><stop offset="1" stop-color="#0b1a33"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a00f4"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#d4a017"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#9aa3ad"/></linearGradient>
+<linearGradient id="bronze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b27a"/><stop offset="1" stop-color="#a0522d"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4a6ff"/><stop offset="1" stop-color="#6a00f4"/></linearGradient>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;} .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;}
+.fade{opacity:0;animation:fi .6s ease forwards;}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pulse{animation:pu 2.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box;}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.35}}
+.draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.2s ease forwards;}
+@keyframes dr{to{stroke-dashoffset:0}}
+
+</style>
+<rect x="1" y="1" width="898" height="268" rx="18" fill="url(#bg)" stroke="#2e2a5c"/>
+<g class="fade" style="animation-delay:0.0s"><rect x="20" y="20" width="200" height="230" rx="14" fill="#fff" fill-opacity=".04" stroke="#00d4ff" stroke-opacity=".55"/><rect x="20" y="20" width="200" height="44" rx="14" fill="#00d4ff" fill-opacity=".18"/><text x="120" y="48" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">🤖 Agentic AI</text>
+<circle cx="40" cy="88" r="4" fill="#00d4ff"/><text x="52" y="93" font-size="13.5" fill="#e6e1ff">AI Agents</text>
+<circle cx="40" cy="120" r="4" fill="#00d4ff"/><text x="52" y="125" font-size="13.5" fill="#e6e1ff">MCP Servers &amp; Tools</text>
+<circle cx="40" cy="152" r="4" fill="#00d4ff"/><text x="52" y="157" font-size="13.5" fill="#e6e1ff">Tool / Function Calling</text>
+<circle cx="40" cy="184" r="4" fill="#00d4ff"/><text x="52" y="189" font-size="13.5" fill="#e6e1ff">Multi-step Orchestration</text>
+</g>
+<g class="fade" style="animation-delay:0.2s"><rect x="237" y="20" width="200" height="230" rx="14" fill="#fff" fill-opacity=".04" stroke="#a78bfa" stroke-opacity=".55"/><rect x="237" y="20" width="200" height="44" rx="14" fill="#a78bfa" fill-opacity=".18"/><text x="337" y="48" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">🧠 GenAI &amp; LLMs</text>
+<circle cx="257" cy="88" r="4" fill="#a78bfa"/><text x="269" y="93" font-size="13.5" fill="#e6e1ff">LLM Integration</text>
+<circle cx="257" cy="120" r="4" fill="#a78bfa"/><text x="269" y="125" font-size="13.5" fill="#e6e1ff">Prompt Engineering</text>
+<circle cx="257" cy="152" r="4" fill="#a78bfa"/><text x="269" y="157" font-size="13.5" fill="#e6e1ff">LLM-as-Judge Eval</text>
+<circle cx="257" cy="184" r="4" fill="#a78bfa"/><text x="269" y="189" font-size="13.5" fill="#e6e1ff">QLoRA Fine-tuning</text>
+<circle cx="257" cy="216" r="4" fill="#a78bfa"/><text x="269" y="221" font-size="13.5" fill="#e6e1ff">Synthetic Data</text>
+</g>
+<g class="fade" style="animation-delay:0.4s"><rect x="454" y="20" width="200" height="230" rx="14" fill="#fff" fill-opacity=".04" stroke="#82aaff" stroke-opacity=".55"/><rect x="454" y="20" width="200" height="44" rx="14" fill="#82aaff" fill-opacity=".18"/><text x="554" y="48" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">📊 Machine Learning</text>
+<circle cx="474" cy="88" r="4" fill="#82aaff"/><text x="486" y="93" font-size="13.5" fill="#e6e1ff">NLP</text>
+<circle cx="474" cy="120" r="4" fill="#82aaff"/><text x="486" y="125" font-size="13.5" fill="#e6e1ff">Explainable AI</text>
+<circle cx="474" cy="152" r="4" fill="#82aaff"/><text x="486" y="157" font-size="13.5" fill="#e6e1ff">Time-Series Forecasting</text>
+<circle cx="474" cy="184" r="4" fill="#82aaff"/><text x="486" y="189" font-size="13.5" fill="#e6e1ff">Healthcare AI</text>
+</g>
+<g class="fade" style="animation-delay:0.6s"><rect x="671" y="20" width="200" height="230" rx="14" fill="#fff" fill-opacity=".04" stroke="#ffcb6b" stroke-opacity=".55"/><rect x="671" y="20" width="200" height="44" rx="14" fill="#ffcb6b" fill-opacity=".18"/><text x="771" y="48" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">⚡ Engineering</text>
+<circle cx="691" cy="88" r="4" fill="#ffcb6b"/><text x="703" y="93" font-size="13.5" fill="#e6e1ff">Full-Stack Web</text>
+<circle cx="691" cy="120" r="4" fill="#ffcb6b"/><text x="703" y="125" font-size="13.5" fill="#e6e1ff">REST APIs</text>
+<circle cx="691" cy="152" r="4" fill="#ffcb6b"/><text x="703" y="157" font-size="13.5" fill="#e6e1ff">Cloud (AWS)</text>
+<circle cx="691" cy="184" r="4" fill="#ffcb6b"/><text x="703" y="189" font-size="13.5" fill="#e6e1ff">CI/CD</text>
+<circle cx="691" cy="216" r="4" fill="#ffcb6b"/><text x="703" y="221" font-size="13.5" fill="#e6e1ff">Agile Delivery</text>
+</g>
+</svg>

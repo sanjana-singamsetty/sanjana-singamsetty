@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0c29"/><stop offset=".55" stop-color="#1b1145"/><stop offset="1" stop-color="#0b1a33"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a00f4"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#d4a017"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#9aa3ad"/></linearGradient>
+<linearGradient id="bronze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b27a"/><stop offset="1" stop-color="#a0522d"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4a6ff"/><stop offset="1" stop-color="#6a00f4"/></linearGradient>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;} .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;}
+.fade{opacity:0;animation:fi .6s ease forwards;}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pulse{animation:pu 2.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box;}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.35}}
+.draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.2s ease forwards;}
+@keyframes dr{to{stroke-dashoffset:0}}
+
+</style>
+<rect x="1" y="1" width="898" height="138" rx="18" fill="url(#bg)" stroke="#2e2a5c"/>
+<g class="fade" style="animation-delay:0.0s"><rect x="20" y="18" width="200" height="104" rx="14" fill="#fff" fill-opacity=".04" stroke="#00d4ff" stroke-opacity=".5"/><text x="120" y="74" font-size="40" font-weight="800" fill="#00d4ff" text-anchor="middle">4</text><text x="120" y="102" font-size="13" fill="#cfcaf0" text-anchor="middle">Peer-reviewed papers</text></g>
+<g class="fade" style="animation-delay:0.2s"><rect x="237" y="18" width="200" height="104" rx="14" fill="#fff" fill-opacity=".04" stroke="#82aaff" stroke-opacity=".5"/><text x="337" y="74" font-size="40" font-weight="800" fill="#82aaff" text-anchor="middle">3</text><text x="337" y="102" font-size="13" fill="#cfcaf0" text-anchor="middle">IEEE conferences</text></g>
+<g class="fade" style="animation-delay:0.4s"><rect x="454" y="18" width="200" height="104" rx="14" fill="#fff" fill-opacity=".04" stroke="#a78bfa" stroke-opacity=".5"/><text x="554" y="74" font-size="40" font-weight="800" fill="#a78bfa" text-anchor="middle">1</text><text x="554" y="102" font-size="13" fill="#cfcaf0" text-anchor="middle">PeerJ journal</text></g>
+<g class="fade" style="animation-delay:0.6s"><rect x="671" y="18" width="200" height="104" rx="14" fill="#fff" fill-opacity=".04" stroke="#ffd700" stroke-opacity=".5"/><text x="771" y="74" font-size="40" font-weight="800" fill="#ffd700" text-anchor="middle">9.48</text><text x="771" y="102" font-size="13" fill="#cfcaf0" text-anchor="middle">CGPA / 10</text></g>
+</svg>
